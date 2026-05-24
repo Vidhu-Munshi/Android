@@ -1,0 +1,30 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Native
+android/app/build/
+android/.gradle/
+ios/Pods/
+ios/build/
+ios/DerivedData/
+*.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata
+
+# Env
+.env
+.env.local
+
+# TFLite models (large binaries — fetch with scripts/fetch-models.sh)
+src/assets/models/*.tflite
+
+# Benchmarks
+benchmark/results/*.json
+!benchmark/results/.gitkeep
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
